@@ -1,0 +1,104 @@
+/* WP AJAX Shortcode: minimal, theme-friendly styles. */
+.wpas-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	align-items: flex-end;
+	margin-bottom: 1.25rem;
+}
+
+.wpas-label {
+	display: block;
+	font-size: 0.875rem;
+	margin-bottom: 0.25rem;
+}
+
+.wpas-search__input {
+	min-width: 14rem;
+	padding: 0.5rem 0.75rem;
+}
+
+.wpas-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.wpas-filter {
+	padding: 0.45rem 0.9rem;
+	border: 1px solid currentColor;
+	border-radius: 999px;
+	background: transparent;
+	cursor: pointer;
+}
+
+.wpas-filter[aria-pressed="true"] {
+	background: #1d2327;
+	border-color: #1d2327;
+	color: #fff;
+}
+
+.wpas-filter:focus-visible,
+.wpas-more:focus-visible,
+.wpas-card__title a:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.wpas-status {
+	font-size: 0.875rem;
+	margin: 0 0 1rem;
+}
+
+.wpas-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	gap: 1.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.wpas[aria-busy="true"] .wpas-grid {
+	opacity: 0.6;
+	transition: opacity 0.2s;
+}
+
+.wpas-card__image {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+}
+
+.wpas-card__title {
+	font-size: 1.125rem;
+	margin: 0.75rem 0 0.25rem;
+}
+
+.wpas-card__date {
+	font-size: 0.8125rem;
+	opacity: 0.75;
+}
+
+.wpas-card__excerpt {
+	margin: 0.5rem 0 0;
+}
+
+.wpas-more {
+	display: block;
+	margin: 1.5rem auto 0;
+	padding: 0.6rem 1.5rem;
+	cursor: pointer;
+}
+
+.wpas-more[hidden] {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wpas[aria-busy="true"] .wpas-grid {
+		transition: none;
+	}
+}
